@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc; /* Softer slate-50 for harmony */
+  --foreground: #030712; /* Very deep Navy-950 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  /* Primary: Logo Navy Blue - Used for Branding & Emphasis */
+  --color-primary-50:  #f0f4fa;
+  --color-primary-100: #dbe6f5;
+  --color-primary-200: #b8cde9;
+  --color-primary-500: #1a3a6e;
+  --color-primary-600: #0e2554;
+  --color-primary-700: #0a1d40;
+  --color-primary-800: #07152e;
+  --color-primary-900: #0B2447; /* User defined Navy */
+  --color-primary-950: #0B2447; /* Exact match from image */
+  
+  /* Accent: Logo Golden Yellow - Used for CTA & Contrast */
+  --color-accent-400: #fbd34d;
+  --color-accent-500: #f59e0b;
+  --color-accent-600: #d97706;
+
+  /* Neutral: High Contrast Grays/Slates */
+  --color-neutral-50:  #fdfdfd;
+  --color-neutral-100: #f6f8fa;
+  --color-neutral-200: #eef1f4;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1e293b;
+  --color-neutral-900: #0f172a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a; /* Slate 900 for cleaner dark mode */
+    --foreground: #f1f5f9;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  @apply selection:bg-primary-500/30 selection:text-primary-800;
+}
+
+.glass {
+  @apply bg-white/80 dark:bg-slate-900/60 backdrop-blur-md border border-slate-200/50 dark:border-white/10 shadow-sm;
+}
+.glass-panel {
+  @apply bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 shadow-xl;
+}
+
+.form-input {
+  @apply w-full px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 text-sm transition-all;
+}
+
+/* Harmonized Shadow Utility */
+.shadow-navy {
+  box-shadow: 0 10px 15px -3px rgba(5, 13, 29, 0.1), 0 4px 6px -4px rgba(5, 13, 29, 0.05);
+}
+.shadow-gold {
+  box-shadow: 0 10px 15px -3px rgba(245, 158, 11, 0.15), 0 4px 6px -4px rgba(245, 158, 11, 0.1);
+}

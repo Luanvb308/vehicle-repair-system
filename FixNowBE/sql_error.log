@@ -1,0 +1,11 @@
+Unknown column 'role' in 'where clause'
+Error: Unknown column 'role' in 'where clause'
+    at PromisePool.query (/Users/nguyenluan/Documents/FixNowBE/node_modules/mysql2/lib/promise/pool.js:36:22)
+    at getAdminStats (/Users/nguyenluan/Documents/FixNowBE/src/controllers/adminStatsController.js:17:16)
+    at Layer.handleRequest (/Users/nguyenluan/Documents/FixNowBE/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/nguyenluan/Documents/FixNowBE/node_modules/router/lib/route.js:157:13)
+    at /Users/nguyenluan/Documents/FixNowBE/src/middleware/roleMiddleware.js:26:9
+    at Layer.handleRequest (/Users/nguyenluan/Documents/FixNowBE/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/nguyenluan/Documents/FixNowBE/node_modules/router/lib/route.js:157:13)
+    at protect (/Users/nguyenluan/Documents/FixNowBE/src/middleware/authMiddleware.js:50:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

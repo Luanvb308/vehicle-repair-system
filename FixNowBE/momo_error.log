@@ -1,0 +1,36 @@
+2026-04-20T14:37:51.230Z: AxiosError: Request failed with status code 400
+    at settle (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:2304:7)
+    at IncomingMessage.handleStreamEnd (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:3772:13)
+    at IncomingMessage.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:5110:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createPOSMomoPayment (/Users/nguyenluan/Documents/FixNowBE/src/controllers/momoController.js:298:26)
+2026-04-20T14:42:05.126Z: AxiosError: Request failed with status code 400
+    at settle (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:2304:7)
+    at IncomingMessage.handleStreamEnd (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:3772:13)
+    at IncomingMessage.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:5110:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createPOSMomoPayment (/Users/nguyenluan/Documents/FixNowBE/src/controllers/momoController.js:302:26) | Details: {"responseTime":1776696125131,"message":"Chữ ký không hợp lệ. Vui lòng kiểm tra dữ liệu gốc trước khi mã hóa : accessKey=***&amount=185000&extraData=b3JkZXJJZERiPTQ2&ipnUrl=https://google.com&orderId=POS_46_1776696124956&orderInfo=Thanh toán POS FixNow: INV-260420-0046&partnerCode=MOMO&redirectUrl=http://localhost:3001/payment-result&requestId=POS_46_1776696124956&requestType=captureWallet.","resultCode":11007}
+2026-04-20T14:43:41.995Z: AxiosError: Request failed with status code 400
+    at settle (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:2304:7)
+    at IncomingMessage.handleStreamEnd (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:3772:13)
+    at IncomingMessage.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:5110:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createPOSMomoPayment (/Users/nguyenluan/Documents/FixNowBE/src/controllers/momoController.js:302:26) | Details: {"responseTime":1776696222002,"message":"Chữ ký không hợp lệ. Vui lòng kiểm tra dữ liệu gốc trước khi mã hóa : accessKey=***&amount=185000&extraData=b3JkZXJJZERiPTQ3&ipnUrl=https://google.com&orderId=POS_47_1776696221824&orderInfo=Thanh toan POS FixNow: INV-260420-0047&partnerCode=MOMO&redirectUrl=http://localhost:3001/payment-result&requestId=POS_47_1776696221824&requestType=captureWallet.","resultCode":11007}
+2026-04-20T14:46:40.033Z: AxiosError: Request failed with status code 400
+    at settle (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:2304:7)
+    at IncomingMessage.handleStreamEnd (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:3772:13)
+    at IncomingMessage.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (/Users/nguyenluan/Documents/FixNowBE/node_modules/axios/dist/node/axios.cjs:5110:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createPOSMomoPayment (/Users/nguyenluan/Documents/FixNowBE/src/controllers/momoController.js:321:26) | Details: {"responseTime":1776696400029,"message":"Chữ ký không hợp lệ. Vui lòng kiểm tra dữ liệu gốc trước khi mã hóa : accessKey=***&amount=185000&extraData=b3JkZXJJZERiPTQ5&ipnUrl=https://google.com&orderId=POS_49_1776696399846&orderInfo=Thanh toan POS FixNow: INV-260420-0049&partnerCode=MOMOBKUN20180529&redirectUrl=http://localhost:3001/payment-result&requestId=POS_49_1776696399846&requestType=captureWallet.","resultCode":11007}
